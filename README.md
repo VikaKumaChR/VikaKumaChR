@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="./Resource/GitHubReadme.png" alt="Illustrated creative workspace with code, color swatches, a camera, and a notebook" width="100%" />
+  <img src="./Resource/GitHubReadme.png" alt="未經許可 · 禁止使用、練習 AI生圖、擴散模型、圖片解析！！！" width="100%" />
 </div>
 
 
